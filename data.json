@@ -1,335 +1,335 @@
 {
-  "timestamp": "2026-11-30T23:32:09.241338+00:00",
+  "timestamp": "2026-12-01T14:36:31.930608+00:00",
   "top_30_funding": [
     {
-      "symbol": "WLFI",
-      "funding_rate": "-0.0008841902",
-      "mark_price": "0.013143",
-      "open_interest": "564639728.0",
-      "premium": "-0.0076981132",
-      "day_volume": "27941528.4276850186"
+      "symbol": "BERA",
+      "funding_rate": "-0.0011210007",
+      "mark_price": "0.08271",
+      "open_interest": "27974875.1999999955",
+      "premium": "-0.0081534772",
+      "day_volume": "3393189.9535559989"
     },
     {
       "symbol": "BLUR",
-      "funding_rate": "-0.0006259393",
-      "mark_price": "0.004013",
-      "open_interest": "194504610.0",
-      "premium": "-0.0049480455",
-      "day_volume": "1661623.1151390001"
+      "funding_rate": "-0.0007783647",
+      "mark_price": "0.00396",
+      "open_interest": "223442974.0",
+      "premium": "-0.0057571965",
+      "day_volume": "470365.7018210001"
+    },
+    {
+      "symbol": "GAS",
+      "funding_rate": "-0.0005652919",
+      "mark_price": "0.96646",
+      "open_interest": "210648.0",
+      "premium": "-0.0058067831",
+      "day_volume": "785925.5046290001"
     },
     {
       "symbol": "ACE",
-      "funding_rate": "-0.0005630399",
-      "mark_price": "0.0758",
-      "open_interest": "3300262.7999999998",
-      "premium": "-0.0013003901",
-      "day_volume": "103373.198948"
-    },
-    {
-      "symbol": "ZORA",
-      "funding_rate": "-0.0005125427",
-      "mark_price": "0.004434",
-      "open_interest": "101383766.0",
-      "premium": "-0.0038133692",
-      "day_volume": "675485.0828259999"
-    },
-    {
-      "symbol": "ME",
-      "funding_rate": "-0.0002123195",
-      "mark_price": "0.0324",
-      "open_interest": "8800723.3999999985",
-      "premium": "-0.0027632791",
-      "day_volume": "215534.903546"
-    },
-    {
-      "symbol": "SKY",
-      "funding_rate": "-0.0002024063",
-      "mark_price": "0.049733",
-      "open_interest": "84665080.0",
-      "premium": "-0.0020060181",
-      "day_volume": "6302780.076279995"
-    },
-    {
-      "symbol": "MOVE",
-      "funding_rate": "-0.0001143362",
-      "mark_price": "0.004497",
-      "open_interest": "93805042.0",
-      "premium": "-0.0011086475",
-      "day_volume": "137284.3361819999"
-    },
-    {
-      "symbol": "EIGEN",
-      "funding_rate": "-0.0001070706",
-      "mark_price": "0.1031",
-      "open_interest": "11599979.8399999999",
-      "premium": "-0.000967118",
-      "day_volume": "449478.3366490002"
-    },
-    {
-      "symbol": "CC",
-      "funding_rate": "-0.000063054",
-      "mark_price": "0.074627",
-      "open_interest": "60973116.0",
-      "premium": "-0.0008697979",
-      "day_volume": "415484.4103959998"
-    },
-    {
-      "symbol": "PNUT",
-      "funding_rate": "-0.0000453967",
-      "mark_price": "0.02682",
-      "open_interest": "14808949.2000000011",
-      "premium": "-0.0007443245",
-      "day_volume": "267128.4854310001"
-    },
-    {
-      "symbol": "RUNE",
-      "funding_rate": "-0.000045388",
-      "mark_price": "0.57723",
-      "open_interest": "4131040.3999999994",
-      "premium": "-0.001727235",
-      "day_volume": "431673.8894489999"
-    },
-    {
-      "symbol": "TRX",
-      "funding_rate": "-0.0000448405",
-      "mark_price": "0.29268",
-      "open_interest": "32350226.0",
-      "premium": "-0.0009761092",
-      "day_volume": "1541595.7916600003"
-    },
-    {
-      "symbol": "kBONK",
-      "funding_rate": "-0.0000425855",
-      "mark_price": "0.002156",
-      "open_interest": "1327231692.0",
+      "funding_rate": "-0.0004605571",
+      "mark_price": "0.0847",
+      "open_interest": "3122775.1800000002",
       "premium": "0.0",
-      "day_volume": "482102.482764"
-    },
-    {
-      "symbol": "TRUMP",
-      "funding_rate": "-0.0000425583",
-      "mark_price": "0.75235",
-      "open_interest": "13792475.5999999996",
-      "premium": "-0.0008360982",
-      "day_volume": "20669578.782887999"
-    },
-    {
-      "symbol": "BABY",
-      "funding_rate": "-0.0000410609",
-      "mark_price": "0.00843",
-      "open_interest": "54321458.0",
-      "premium": "-0.0001184133",
-      "day_volume": "372970.6622569999"
-    },
-    {
-      "symbol": "MERL",
-      "funding_rate": "-0.0000362037",
-      "mark_price": "0.02699",
-      "open_interest": "20762198.0",
-      "premium": "-0.0004437049",
-      "day_volume": "101286.358688"
-    },
-    {
-      "symbol": "RENDER",
-      "funding_rate": "-0.000036152",
-      "mark_price": "1.3034",
-      "open_interest": "1367918.0",
-      "premium": "-0.0007352378",
-      "day_volume": "610808.0576400001"
-    },
-    {
-      "symbol": "BIGTIME",
-      "funding_rate": "-0.0000312434",
-      "mark_price": "0.004375",
-      "open_interest": "109941986.0",
-      "premium": "-0.001368301",
-      "day_volume": "336901.1835400001"
-    },
-    {
-      "symbol": "FIL",
-      "funding_rate": "-0.0000306491",
-      "mark_price": "0.52812",
-      "open_interest": "4752968.3999999994",
-      "premium": "-0.0008511121",
-      "day_volume": "341758.0230929999"
-    },
-    {
-      "symbol": "CAKE",
-      "funding_rate": "-0.0000303043",
-      "mark_price": "1.5406",
-      "open_interest": "515563.0",
-      "premium": "-0.0007385811",
-      "day_volume": "190908.1915500001"
-    },
-    {
-      "symbol": "S",
-      "funding_rate": "-0.0000300051",
-      "mark_price": "0.028144",
-      "open_interest": "12585500.0",
-      "premium": "-0.0009923799",
-      "day_volume": "124176.886782"
-    },
-    {
-      "symbol": "HYPE",
-      "funding_rate": "0.0000295853",
-      "mark_price": "67.824",
-      "open_interest": "19038520.7999999821",
-      "premium": "0.0002522645",
-      "day_volume": "590203625.2482198477"
-    },
-    {
-      "symbol": "ANIME",
-      "funding_rate": "-0.000028636",
-      "mark_price": "0.002257",
-      "open_interest": "83304172.0",
-      "premium": "-0.0013256739",
-      "day_volume": "88400.54586"
-    },
-    {
-      "symbol": "IO",
-      "funding_rate": "-0.0000278592",
-      "mark_price": "0.09526",
-      "open_interest": "4025657.0",
-      "premium": "-0.000733522",
-      "day_volume": "177621.580635"
-    },
-    {
-      "symbol": "SAND",
-      "funding_rate": "-0.0000262944",
-      "mark_price": "0.034236",
-      "open_interest": "11796794.0",
-      "premium": "-0.0006413994",
-      "day_volume": "143637.002511"
-    },
-    {
-      "symbol": "W",
-      "funding_rate": "-0.0000255996",
-      "mark_price": "0.00908",
-      "open_interest": "153185786.3999999762",
-      "premium": "0.0",
-      "day_volume": "246256.664936"
-    },
-    {
-      "symbol": "APT",
-      "funding_rate": "-0.0000250168",
-      "mark_price": "0.3868",
-      "open_interest": "5283803.6200000001",
-      "premium": "-0.0005165289",
-      "day_volume": "519224.7976830003"
+      "day_volume": "64106.959347"
     },
     {
       "symbol": "kLUNC",
-      "funding_rate": "-0.0000242026",
-      "mark_price": "0.04634",
-      "open_interest": "23285038.0",
-      "premium": "-0.0002153919",
-      "day_volume": "449343.6662570001"
+      "funding_rate": "-0.0002497839",
+      "mark_price": "0.046497",
+      "open_interest": "17558224.0",
+      "premium": "-0.0026358084",
+      "day_volume": "691422.9761599998"
     },
     {
-      "symbol": "WCT",
-      "funding_rate": "-0.0000200757",
-      "mark_price": "0.028032",
-      "open_interest": "7357594.0",
-      "premium": "-0.0013162576",
-      "day_volume": "142539.6339230001"
+      "symbol": "WLFI",
+      "funding_rate": "-0.0001983245",
+      "mark_price": "0.014183",
+      "open_interest": "498154258.0",
+      "premium": "-0.0032341981",
+      "day_volume": "21282518.6908069775"
     },
     {
-      "symbol": "INIT",
-      "funding_rate": "-0.0000156973",
-      "mark_price": "0.097042",
-      "open_interest": "4101698.0",
-      "premium": "-0.0001338206",
-      "day_volume": "1152314.3507029992"
+      "symbol": "XTEN",
+      "funding_rate": "0.0001631422",
+      "mark_price": "0.15279",
+      "open_interest": "43743410.0",
+      "premium": "0.0",
+      "day_volume": "21088928.7801999711"
+    },
+    {
+      "symbol": "USUAL",
+      "funding_rate": "-0.000161319",
+      "mark_price": "0.01118",
+      "open_interest": "27691597.8000000007",
+      "premium": "-0.0017841213",
+      "day_volume": "377876.9675590001"
+    },
+    {
+      "symbol": "MERL",
+      "funding_rate": "-0.0001488192",
+      "mark_price": "0.026216",
+      "open_interest": "22264392.0",
+      "premium": "-0.0015582836",
+      "day_volume": "136755.449199"
+    },
+    {
+      "symbol": "SKY",
+      "funding_rate": "-0.0001487778",
+      "mark_price": "0.053239",
+      "open_interest": "76810182.0",
+      "premium": "-0.001911795",
+      "day_volume": "4733321.4211679986"
+    },
+    {
+      "symbol": "BIGTIME",
+      "funding_rate": "-0.0001441585",
+      "mark_price": "0.004213",
+      "open_interest": "105800430.0",
+      "premium": "-0.0028402367",
+      "day_volume": "223060.623417"
+    },
+    {
+      "symbol": "LINEA",
+      "funding_rate": "-0.0000599494",
+      "mark_price": "0.001721",
+      "open_interest": "415244006.0",
+      "premium": "-0.0011580776",
+      "day_volume": "238649.3040390001"
+    },
+    {
+      "symbol": "NIL",
+      "funding_rate": "-0.0000512331",
+      "mark_price": "0.043691",
+      "open_interest": "18769042.0",
+      "premium": "-0.0012338345",
+      "day_volume": "849364.031377"
+    },
+    {
+      "symbol": "CC",
+      "funding_rate": "-0.0000388363",
+      "mark_price": "0.076645",
+      "open_interest": "59532274.0",
+      "premium": "-0.0011724857",
+      "day_volume": "370847.504256"
+    },
+    {
+      "symbol": "kPEPE",
+      "funding_rate": "-0.0000312451",
+      "mark_price": "0.003551",
+      "open_interest": "4511681136.0",
+      "premium": "-0.0011254924",
+      "day_volume": "19729316.6822230071"
+    },
+    {
+      "symbol": "STRK",
+      "funding_rate": "-0.0000272971",
+      "mark_price": "0.02828",
+      "open_interest": "499924014.3999998569",
+      "premium": "-0.0010596962",
+      "day_volume": "4399916.6037909985"
+    },
+    {
+      "symbol": "XMR",
+      "funding_rate": "-0.0000260449",
+      "mark_price": "385.05",
+      "open_interest": "147793.002",
+      "premium": "-0.0027731702",
+      "day_volume": "34232112.0782999992"
+    },
+    {
+      "symbol": "RENDER",
+      "funding_rate": "-0.0000253174",
+      "mark_price": "1.3011",
+      "open_interest": "1361354.5999999999",
+      "premium": "-0.0020406754",
+      "day_volume": "672792.3850500002"
+    },
+    {
+      "symbol": "TRX",
+      "funding_rate": "-0.0000248461",
+      "mark_price": "0.28955",
+      "open_interest": "32220172.0",
+      "premium": "-0.0008038641",
+      "day_volume": "2961168.4136000006"
+    },
+    {
+      "symbol": "PNUT",
+      "funding_rate": "-0.000021429",
+      "mark_price": "0.02774",
+      "open_interest": "13960256.5999999996",
+      "premium": "-0.0003601008",
+      "day_volume": "348745.456705"
+    },
+    {
+      "symbol": "ME",
+      "funding_rate": "-0.0000201092",
+      "mark_price": "0.03334",
+      "open_interest": "9806874.1999999993",
+      "premium": "-0.0002994909",
+      "day_volume": "182313.0872"
+    },
+    {
+      "symbol": "W",
+      "funding_rate": "-0.00001497",
+      "mark_price": "0.00914",
+      "open_interest": "148508280.5999999642",
+      "premium": "-0.0010928962",
+      "day_volume": "276543.418774"
+    },
+    {
+      "symbol": "DOGE",
+      "funding_rate": "-0.0000128308",
+      "mark_price": "0.058676",
+      "open_interest": "407604344.0",
+      "premium": "-0.0009709234",
+      "day_volume": "5697703.2612969987"
+    },
+    {
+      "symbol": "ETH",
+      "funding_rate": "0.0000125",
+      "mark_price": "1692.4",
+      "open_interest": "629309.2085999999",
+      "premium": "-0.0012820513",
+      "day_volume": "835014443.5172196627"
+    },
+    {
+      "symbol": "ATOM",
+      "funding_rate": "0.0000125",
+      "mark_price": "1.1941",
+      "open_interest": "2893605.8799999999",
+      "premium": "-0.0010874111",
+      "day_volume": "744260.0231150001"
+    },
+    {
+      "symbol": "DYDX",
+      "funding_rate": "0.0000125",
+      "mark_price": "0.07283",
+      "open_interest": "15488866.5999999996",
+      "premium": "0.0",
+      "day_volume": "95991.245351"
+    },
+    {
+      "symbol": "SOL",
+      "funding_rate": "0.0000125",
+      "mark_price": "72.958",
+      "open_interest": "3932610.9200000009",
+      "premium": "-0.001013907",
+      "day_volume": "134223896.6775600612"
+    },
+    {
+      "symbol": "AVAX",
+      "funding_rate": "0.0000125",
+      "mark_price": "6.554",
+      "open_interest": "1797321.4200000002",
+      "premium": "-0.0002593242",
+      "day_volume": "2294734.6647419995"
+    },
+    {
+      "symbol": "BNB",
+      "funding_rate": "0.0000125",
+      "mark_price": "558.99",
+      "open_interest": "38037.324",
+      "premium": "-0.0004775361",
+      "day_volume": "3901102.6439700024"
+    },
+    {
+      "symbol": "APE",
+      "funding_rate": "0.0000125",
+      "mark_price": "0.07127",
+      "open_interest": "6918490.6000000006",
+      "premium": "-0.0001402328",
+      "day_volume": "182744.7848919999"
     }
   ],
   "high_apy_pools": [],
   "us_stocks": [
     {
       "symbol": "AAPL",
-      "price": 354.0,
-      "change_percent": -1.2662488,
-      "volume": 61179184,
-      "market_state": "POST"
+      "price": 350.7,
+      "change_percent": -0.93219995,
+      "volume": 2520899,
+      "market_state": "REGULAR"
     },
     {
       "symbol": "TSLA",
-      "price": 413.73,
-      "change_percent": 3.4325025,
-      "volume": 45642813,
-      "market_state": "POST"
+      "price": 418.46,
+      "change_percent": 1.143253,
+      "volume": 2818900,
+      "market_state": "REGULAR"
     },
     {
       "symbol": "MSFT",
-      "price": 487.2,
-      "change_percent": -1.1463921,
-      "volume": 39885762,
-      "market_state": "POST"
+      "price": 480.13,
+      "change_percent": -1.4511509,
+      "volume": 2961104,
+      "market_state": "REGULAR"
     },
     {
       "symbol": "SPY",
-      "price": 732.92,
-      "change_percent": 0.631587,
-      "volume": 58759452,
-      "market_state": "POST"
+      "price": 734.79,
+      "change_percent": 0.42779502,
+      "volume": 3029120,
+      "market_state": "REGULAR"
     },
     {
       "symbol": "QQQ",
-      "price": 658.15,
-      "change_percent": 1.0998685,
-      "volume": 48002141,
-      "market_state": "POST"
+      "price": 660.31,
+      "change_percent": 0.32818857,
+      "volume": 3608285,
+      "market_state": "REGULAR"
     }
   ],
   "hk_stocks": [
     {
       "symbol": "hk00700",
       "name": "腾讯控股",
-      "price": "359.200",
-      "change_percent": "2.05"
+      "price": "350.000",
+      "change_percent": "-2.56"
     },
     {
       "symbol": "hk09988",
       "name": "阿里巴巴-W",
-      "price": "89.000",
-      "change_percent": "0.79"
+      "price": "87.350",
+      "change_percent": "-1.85"
     },
     {
       "symbol": "hk00388",
       "name": "香港交易所",
-      "price": "371.000",
-      "change_percent": "2.09"
+      "price": "370.000",
+      "change_percent": "-0.27"
     },
     {
       "symbol": "hk02318",
       "name": "中国平安",
-      "price": "53.950",
-      "change_percent": "4.45"
+      "price": "53.550",
+      "change_percent": "-0.74"
     },
     {
       "symbol": "hk00005",
       "name": "汇丰控股",
-      "price": "130.500",
-      "change_percent": "0.46"
+      "price": "129.900",
+      "change_percent": "-0.46"
     }
   ],
   "fx_rates": {
     "base": "USD",
-    "timestamp": "Mon, 30 Nov 2026 00:02:32 +0000",
+    "timestamp": "Tue, 01 Dec 2026 00:02:31 +0000",
     "rates": {
-      "CNY": 6.663913,
-      "EUR": 0.914315,
-      "JPY": 159.541396,
-      "GBP": 0.763443,
-      "HKD": 7.828584,
-      "KRW": 1334.281525,
-      "INR": 93.154575,
-      "BRL": 5.542813
+      "CNY": 6.667649,
+      "EUR": 0.918265,
+      "JPY": 159.631828,
+      "GBP": 0.766688,
+      "HKD": 7.831642,
+      "KRW": 1327.602215,
+      "INR": 92.384846,
+      "BRL": 5.55799
     }
   },
   "fear_greed": {
-    "value": "19",
+    "value": "12",
     "classification": "Extreme Fear",
-    "timestamp": "1795996800"
+    "timestamp": "1796083200"
   },
   "theblock_news": [],
   "panews_news": []
