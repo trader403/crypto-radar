@@ -1,245 +1,245 @@
 {
-  "timestamp": "2026-12-25T21:26:34.085917+00:00",
+  "timestamp": "2026-12-26T01:30:11.710972+00:00",
   "top_30_funding": [
     {
+      "symbol": "MOVE",
+      "funding_rate": "-0.0042182623",
+      "mark_price": "0.004205",
+      "open_interest": "78636248.0",
+      "premium": "-0.0283084005",
+      "day_volume": "274264.151436"
+    },
+    {
       "symbol": "INIT",
-      "funding_rate": "-0.0038962673",
-      "mark_price": "0.24277",
-      "open_interest": "7023640.0",
-      "premium": "-0.0298994875",
-      "day_volume": "6038919.0045299977"
+      "funding_rate": "-0.0031588588",
+      "mark_price": "0.24255",
+      "open_interest": "7139268.0",
+      "premium": "-0.0193960881",
+      "day_volume": "3431293.0902700014"
+    },
+    {
+      "symbol": "ME",
+      "funding_rate": "-0.0006802936",
+      "mark_price": "0.03162",
+      "open_interest": "6572886.0",
+      "premium": "-0.0185643564",
+      "day_volume": "53636.609325"
     },
     {
       "symbol": "SUPER",
-      "funding_rate": "-0.0007145083",
-      "mark_price": "0.10244",
-      "open_interest": "5625104.0",
-      "premium": "-0.0074540174",
-      "day_volume": "1737545.4163190003"
+      "funding_rate": "-0.00035515",
+      "mark_price": "0.099445",
+      "open_interest": "5252122.0",
+      "premium": "-0.0035735736",
+      "day_volume": "1807374.4228090004"
     },
     {
-      "symbol": "RUNE",
-      "funding_rate": "0.0002461385",
-      "mark_price": "0.48549",
-      "open_interest": "4701005.0",
-      "premium": "0.0060737977",
-      "day_volume": "246208.3352039999"
+      "symbol": "PURR",
+      "funding_rate": "0.0001806807",
+      "mark_price": "0.075551",
+      "open_interest": "131519732.0",
+      "premium": "0.0",
+      "day_volume": "607726.29772"
+    },
+    {
+      "symbol": "NOT",
+      "funding_rate": "-0.0001444655",
+      "mark_price": "0.00029",
+      "open_interest": "1580105166.0",
+      "premium": "-0.0034364261",
+      "day_volume": "68969.914434"
+    },
+    {
+      "symbol": "XTEN",
+      "funding_rate": "0.0001346869",
+      "mark_price": "0.17764",
+      "open_interest": "48859126.0",
+      "premium": "0.0000056464",
+      "day_volume": "547342.6829799998"
     },
     {
       "symbol": "WLFI",
-      "funding_rate": "-0.0001663083",
-      "mark_price": "0.006671",
-      "open_interest": "805691676.0",
-      "premium": "-0.0016454749",
-      "day_volume": "1738686.5111259988"
-    },
-    {
-      "symbol": "ONDO",
-      "funding_rate": "-0.0000676018",
-      "mark_price": "0.15813",
-      "open_interest": "67445270.0",
-      "premium": "-0.0011616162",
-      "day_volume": "3013408.5213400009"
-    },
-    {
-      "symbol": "ALGO",
-      "funding_rate": "-0.0000486557",
-      "mark_price": "0.10805",
-      "open_interest": "41678794.0",
-      "premium": "-0.0010533027",
-      "day_volume": "1699006.7799399991"
-    },
-    {
-      "symbol": "TRUMP",
-      "funding_rate": "-0.0000474516",
-      "mark_price": "0.76495",
-      "open_interest": "11547097.4000000004",
-      "premium": "-0.001070566",
-      "day_volume": "1203621.1170380004"
-    },
-    {
-      "symbol": "APT",
-      "funding_rate": "-0.0000334309",
-      "mark_price": "0.3513",
-      "open_interest": "4797616.0199999996",
-      "premium": "-0.001137333",
-      "day_volume": "334013.1775810001"
-    },
-    {
-      "symbol": "GALA",
-      "funding_rate": "-0.0000307022",
-      "mark_price": "0.000885",
-      "open_interest": "885762994.0",
-      "premium": "0.0",
-      "day_volume": "1480823.6398139999"
-    },
-    {
-      "symbol": "BABY",
-      "funding_rate": "-0.0000299309",
-      "mark_price": "0.004935",
-      "open_interest": "98288318.0",
-      "premium": "-0.0006066734",
-      "day_volume": "254265.9575820001"
+      "funding_rate": "-0.000088043",
+      "mark_price": "0.006724",
+      "open_interest": "805475506.0",
+      "premium": "-0.0013361045",
+      "day_volume": "1367667.7591140002"
     },
     {
       "symbol": "kPEPE",
-      "funding_rate": "-0.0000287437",
-      "mark_price": "0.003887",
-      "open_interest": "3949419970.0",
-      "premium": "-0.0005141388",
-      "day_volume": "5250927.3836770039"
+      "funding_rate": "-0.0000653454",
+      "mark_price": "0.003965",
+      "open_interest": "3972173224.0",
+      "premium": "-0.0007556675",
+      "day_volume": "5003745.3961079996"
     },
     {
-      "symbol": "AERO",
-      "funding_rate": "-0.000027304",
-      "mark_price": "0.41253",
-      "open_interest": "16342294.0",
-      "premium": "-0.0005787121",
-      "day_volume": "4023851.9858799991"
+      "symbol": "APE",
+      "funding_rate": "-0.0000645744",
+      "mark_price": "0.05068",
+      "open_interest": "15386416.0",
+      "premium": "-0.0001969279",
+      "day_volume": "212027.325217"
     },
     {
-      "symbol": "SOL",
-      "funding_rate": "-0.0000209404",
-      "mark_price": "60.92",
-      "open_interest": "4851942.8400000008",
-      "premium": "-0.0006643646",
-      "day_volume": "142724187.0804199278"
+      "symbol": "JUP",
+      "funding_rate": "-0.0000605919",
+      "mark_price": "0.20158",
+      "open_interest": "31374712.0",
+      "premium": "-0.0003567889",
+      "day_volume": "1552933.3275800003"
     },
     {
-      "symbol": "BIO",
-      "funding_rate": "0.0000205166",
-      "mark_price": "0.012848",
-      "open_interest": "41905344.0",
-      "premium": "0.0010910224",
-      "day_volume": "41896.496069"
+      "symbol": "ONDO",
+      "funding_rate": "-0.0000536229",
+      "mark_price": "0.15971",
+      "open_interest": "67163688.0",
+      "premium": "-0.0006752532",
+      "day_volume": "2951587.9800699996"
     },
     {
-      "symbol": "kBONK",
-      "funding_rate": "-0.0000197964",
-      "mark_price": "0.00198",
-      "open_interest": "681688460.0",
-      "premium": "-0.0005045409",
-      "day_volume": "162610.687662"
+      "symbol": "GALA",
+      "funding_rate": "-0.000049339",
+      "mark_price": "0.000892",
+      "open_interest": "903912974.0",
+      "premium": "-0.0011198208",
+      "day_volume": "888701.7213410002"
     },
     {
-      "symbol": "MNT",
-      "funding_rate": "0.0000197005",
-      "mark_price": "0.19458",
-      "open_interest": "5081598.7999999998",
-      "premium": "0.0018027298",
-      "day_volume": "296712.372557"
+      "symbol": "SYRUP",
+      "funding_rate": "0.0000472313",
+      "mark_price": "0.069412",
+      "open_interest": "41286106.0",
+      "premium": "0.0009385604",
+      "day_volume": "88251.631269"
     },
     {
-      "symbol": "POPCAT",
-      "funding_rate": "-0.000019619",
-      "mark_price": "0.023359",
-      "open_interest": "16960866.0",
-      "premium": "-0.0008114457",
-      "day_volume": "57470.131014"
+      "symbol": "ZORA",
+      "funding_rate": "-0.0000420577",
+      "mark_price": "0.003721",
+      "open_interest": "75594154.0",
+      "premium": "-0.0024096386",
+      "day_volume": "52570.874176"
+    },
+    {
+      "symbol": "BABY",
+      "funding_rate": "-0.0000393902",
+      "mark_price": "0.004936",
+      "open_interest": "96316766.0",
+      "premium": "-0.0012128563",
+      "day_volume": "195927.3250209999"
+    },
+    {
+      "symbol": "MINA",
+      "funding_rate": "-0.0000337543",
+      "mark_price": "0.037371",
+      "open_interest": "20647820.0",
+      "premium": "-0.0006138244",
+      "day_volume": "41034.992029"
+    },
+    {
+      "symbol": "XMR",
+      "funding_rate": "-0.0000325238",
+      "mark_price": "411.98",
+      "open_interest": "121551.148",
+      "premium": "-0.0001722005",
+      "day_volume": "34234723.1802399904"
+    },
+    {
+      "symbol": "TRUMP",
+      "funding_rate": "-0.0000320475",
+      "mark_price": "0.7755",
+      "open_interest": "11501364.0",
+      "premium": "-0.0003736536",
+      "day_volume": "1290133.4475020003"
+    },
+    {
+      "symbol": "HEMI",
+      "funding_rate": "0.0000241698",
+      "mark_price": "0.002169",
+      "open_interest": "152946164.0",
+      "premium": "0.0009242144",
+      "day_volume": "26846.112367"
     },
     {
       "symbol": "ADA",
-      "funding_rate": "-0.0000191163",
-      "mark_price": "0.12905",
-      "open_interest": "138588152.0",
-      "premium": "-0.0002710027",
-      "day_volume": "1951259.5848699987"
+      "funding_rate": "-0.0000189286",
+      "mark_price": "0.13095",
+      "open_interest": "138803248.0",
+      "premium": "-0.0002899657",
+      "day_volume": "1922659.2732899995"
     },
     {
-      "symbol": "SAGA",
-      "funding_rate": "0.0000176268",
-      "mark_price": "0.01078",
-      "open_interest": "128233886.0",
-      "premium": "0.0",
-      "day_volume": "27415.0434"
+      "symbol": "USELESS",
+      "funding_rate": "0.0000152438",
+      "mark_price": "0.13258",
+      "open_interest": "51914038.0",
+      "premium": "0.0006270824",
+      "day_volume": "2597690.7472600006"
     },
     {
-      "symbol": "WLD",
-      "funding_rate": "-0.0000161732",
-      "mark_price": "0.25634",
-      "open_interest": "106518302.8000000119",
-      "premium": "-0.0007405964",
-      "day_volume": "5108964.2659010012"
-    },
-    {
-      "symbol": "BTC",
-      "funding_rate": "0.0000125",
-      "mark_price": "49479.0",
-      "open_interest": "49606.56974",
-      "premium": "-0.0002484999",
-      "day_volume": "2721724904.9502830505"
+      "symbol": "TRX",
+      "funding_rate": "-0.0000142562",
+      "mark_price": "0.28618",
+      "open_interest": "26442212.0",
+      "premium": "-0.0005866946",
+      "day_volume": "1267272.7188800003"
     },
     {
       "symbol": "ETH",
       "funding_rate": "0.0000125",
-      "mark_price": "1577.2",
-      "open_interest": "656455.2944",
-      "premium": "-0.0004119269",
-      "day_volume": "596338871.0678194761"
+      "mark_price": "1590.4",
+      "open_interest": "653993.8414",
+      "premium": "-0.0002890991",
+      "day_volume": "610112358.0848802328"
+    },
+    {
+      "symbol": "ATOM",
+      "funding_rate": "0.0000125",
+      "mark_price": "0.9635",
+      "open_interest": "2173645.2599999998",
+      "premium": "-0.0010357328",
+      "day_volume": "445216.855591"
     },
     {
       "symbol": "DYDX",
       "funding_rate": "0.0000125",
-      "mark_price": "0.05468",
-      "open_interest": "16486675.4000000004",
-      "premium": "-0.0001826484",
-      "day_volume": "19747.809994"
+      "mark_price": "0.05543",
+      "open_interest": "16475897.0",
+      "premium": "0.0",
+      "day_volume": "20469.792229"
+    },
+    {
+      "symbol": "SOL",
+      "funding_rate": "0.0000125",
+      "mark_price": "61.461",
+      "open_interest": "4877199.7799999993",
+      "premium": "-0.0001317502",
+      "day_volume": "134030793.233559981"
     },
     {
       "symbol": "AVAX",
       "funding_rate": "0.0000125",
-      "mark_price": "5.9001",
-      "open_interest": "1668856.78",
-      "premium": "-0.0003218648",
-      "day_volume": "1096113.9193990002"
+      "mark_price": "5.9304",
+      "open_interest": "1667064.26",
+      "premium": "-0.0000674138",
+      "day_volume": "1107034.6117090003"
     },
     {
       "symbol": "BNB",
       "funding_rate": "0.0000125",
-      "mark_price": "465.04",
-      "open_interest": "45744.538",
-      "premium": "-0.00018917",
-      "day_volume": "2332106.59809"
-    },
-    {
-      "symbol": "APE",
-      "funding_rate": "0.0000125",
-      "mark_price": "0.04962",
-      "open_interest": "15010525.4000000004",
-      "premium": "0.0",
-      "day_volume": "164813.1137479999"
+      "mark_price": "468.0",
+      "open_interest": "45224.114",
+      "premium": "-0.0002563117",
+      "day_volume": "3338400.7263600002"
     },
     {
       "symbol": "LTC",
       "funding_rate": "0.0000125",
-      "mark_price": "41.489",
-      "open_interest": "326758.26",
-      "premium": "-0.0004648273",
-      "day_volume": "1418909.0698699993"
-    },
-    {
-      "symbol": "ARB",
-      "funding_rate": "0.0000125",
-      "mark_price": "0.10638",
-      "open_interest": "40643968.6000000015",
-      "premium": "0.0",
-      "day_volume": "1171396.2518359993"
-    },
-    {
-      "symbol": "DOGE",
-      "funding_rate": "0.0000125",
-      "mark_price": "0.049817",
-      "open_interest": "349384312.0",
-      "premium": "-0.0000401365",
-      "day_volume": "5370797.0736360019"
-    },
-    {
-      "symbol": "LDO",
-      "funding_rate": "0.0000125",
-      "mark_price": "0.21762",
-      "open_interest": "20589413.5999999978",
-      "premium": "0.0",
-      "day_volume": "760357.634039999"
+      "mark_price": "42.305",
+      "open_interest": "328674.76",
+      "premium": "-0.0002646315",
+      "day_volume": "1624197.3472299993"
     }
   ],
   "high_apy_pools": [],
@@ -314,22 +314,22 @@
   ],
   "fx_rates": {
     "base": "USD",
-    "timestamp": "Fri, 25 Dec 2026 00:02:31 +0000",
+    "timestamp": "Sat, 26 Dec 2026 00:02:31 +0000",
     "rates": {
-      "CNY": 6.6887,
-      "EUR": 0.934272,
-      "JPY": 161.934861,
-      "GBP": 0.782334,
-      "HKD": 7.838094,
-      "KRW": 1334.691173,
-      "INR": 92.954692,
-      "BRL": 5.648479
+      "CNY": 6.688591,
+      "EUR": 0.934596,
+      "JPY": 161.894087,
+      "GBP": 0.781931,
+      "HKD": 7.838221,
+      "KRW": 1335.39271,
+      "INR": 92.946475,
+      "BRL": 5.648182
     }
   },
   "fear_greed": {
     "value": "15",
     "classification": "Extreme Fear",
-    "timestamp": "1798156800"
+    "timestamp": "1798243200"
   },
   "theblock_news": [],
   "panews_news": []
